@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.cache/*
+# Ship the prebuilt catalog so the API never has to download the dataset at startup (see docs/deployment-plan.md)
+!.cache/restaurants/
+.cache/restaurants/*.tmp
+*.egg-info/
+dist/
+build/
+.DS_Store

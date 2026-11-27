@@ -1,0 +1,21 @@
+# Data
+datasets>=2.19.0
+
+# UI
+streamlit>=1.32.0
+
+# API (Next.js frontend)
+fastapi>=0.110
+uvicorn>=0.29
+
+# Testing HTTP endpoints
+httpx>=0.27
+
+# LLM (OpenAI-compatible client)
+openai>=1.30.0
+
+# Config
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=8.0.0

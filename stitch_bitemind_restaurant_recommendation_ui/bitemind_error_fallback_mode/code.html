@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-error":"#690005","error-container":"#93000a","surface-dim":"#101319","tertiary-container":"#00b07a","background":"#101319","surface":"#101319","tertiary-fixed":"#6ffbbe","on-primary-container":"#582200","surface-container-high":"#272a30","on-primary":"#552100","on-surface-variant":"#e0c0b1","surface-container-low":"#191c22","on-tertiary-fixed":"#002113","secondary-container":"#d97722","inverse-surface":"#e1e2eb","primary-container":"#f97316","surface-container-highest":"#32353b","on-tertiary-container":"#003b26","primary":"#ffb690","on-secondary":"#4f2500","on-primary-fixed-variant":"#783200","secondary-fixed":"#ffdcc5","on-tertiary-fixed-variant":"#005236","surface-container-lowest":"#0b0e14","primary-fixed":"#ffdbca","outline":"#a78b7d","on-error-container":"#ffdad6","surface-tint":"#ffb690","inverse-primary":"#9d4300","surface-container":"#1d2026","tertiary":"#4edea3","outline-variant":"#584237","secondary":"#ffb783","on-primary-fixed":"#341100","error":"#ffb4ab","on-tertiary":"#003824","inverse-on-surface":"#2d3037","surface-bright":"#363940","surface-variant":"#32353b","on-secondary-fixed":"#301400","tertiary-fixed-dim":"#4edea3","on-background":"#e1e2eb","on-secondary-fixed-variant":"#713700","primary-fixed-dim":"#ffb690","on-secondary-container":"#451f00","secondary-fixed-dim":"#ffb783","on-surface":"#e1e2eb"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-md":"1rem","space-xl":"2.5rem","margin-sm":"1rem","space-xs":"0.25rem",gutter:"1.5rem","space-sm":"0.5rem","gutter-sm":"1rem","space-lg":"1.5rem",margin:"2rem"},fontFamily:{"headline-md":["Playfair Display"],"display-lg-mobile":["Playfair Display"],"display-lg":["Playfair Display"],"label-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"label-caps":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"headline-sm":["Playfair Display"],"headline-lg":["Playfair Display"],"title-md":["Plus Jakarta Sans"],"editorial-quote":["Playfair Display"],"body-sm":["Plus Jakarta Sans"]},fontSize:{"headline-md":["24px",{lineHeight:"32px",letterSpacing:"0em",fontWeight:"500"}],"display-lg-mobile":["36px",{lineHeight:"44px",letterSpacing:"-0.015em",fontWeight:"600"}],"display-lg":["48px",{lineHeight:"56px",letterSpacing:"-0.02em",fontWeight:"600"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.02em",fontWeight:"600"}],"body-md":["14px",{lineHeight:"22px",letterSpacing:"0em",fontWeight:"400"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"500"}],"label-caps":["10px",{lineHeight:"14px",letterSpacing:"0.08em",fontWeight:"700"}],"body-lg":["16px",{lineHeight:"26px",letterSpacing:"0em",fontWeight:"400"}],"headline-sm":["20px",{lineHeight:"28px",letterSpacing:"0em",fontWeight:"500"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.01em",fontWeight:"600"}],"title-md":["18px",{lineHeight:"26px",letterSpacing:"-0.005em",fontWeight:"600"}],"editorial-quote":["15px",{lineHeight:"24px",letterSpacing:"0.01em",fontWeight:"400"}],"body-sm":["12px",{lineHeight:"18px",letterSpacing:"0.01em",fontWeight:"400"}]}}}};</script></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_12px_32px_-6px_rgba(0,0,0,0.55),0_0_0_1px_rgba(249,115,22,0.08)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md shrink-0"><img alt="BiteMind Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcFoHvW5_funtqVxdmuY3iNEcNPYH81ITE2aL8AnHr8jv4NYwMbgmLNrskt9CxSLu_gsHS5hAfS5GPCNubkV0Gp7d-RR6VpnaihKaIz1ZH8CtHlkOV7lxxBlkrT1lTLm2Xh2cOI2DcNGfiK-CgEAwd6T8X48MGnDDkBt1T8TZhdYG5IH3xGY1qnDShDMJGs7NUIn7xvBXuSFve5SZFZXQ8ZDLjJARU9ieqv1i57wM"/><div class="flex flex-col"><span class="font-headline-md text-headline-md tracking-tight text-primary leading-none">BiteMind</span><span class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant/80 mt-space-xs">Find your next meal with AI</span></div></div><nav class="hidden xl:flex items-center gap-space-xs bg-surface-container-lowest/80 p-1.5 rounded-full" data-active-classes="bg-primary-container text-on-primary-container font-label-lg text-label-lg rounded-full shadow-[0_2px_12px_rgba(249,115,22,0.25)]"><a aria-current="page" class="px-space-md py-space-xs transition-all bg-primary-container text-on-primary-container font-label-lg text-label-lg rounded-full shadow-[0_2px_12px_rgba(249,115,22,0.25)]" data-path="discover" href="#">Discover</a><a class="font-label-lg text-label-lg px-space-md py-space-xs rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all" data-path="saved-curations" href="#">Saved Curations</a><a class="font-label-lg text-label-lg px-space-md py-space-xs rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all" data-path="taste-profile" href="#">Taste Profile</a><a class="font-label-lg text-label-lg px-space-md py-space-xs rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all" data-path="city-guide" href="#">City Guide</a></nav><div class="flex items-center gap-space-md shrink-0"><div class="hidden md:flex items-center gap-space-xs px-space-sm py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors cursor-pointer"><span class="material-symbols-outlined text-[16px] text-primary">near_me</span><span class="font-label-md text-label-md">Bengaluru • Indiranagar</span><span class="material-symbols-outlined text-[14px]">expand_more</span></div><div class="hidden lg:flex items-center gap-space-xs px-space-sm py-1.5 rounded-full bg-surface-container-lowest"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-tertiary"></span></span><span class="font-label-caps text-label-caps tracking-wider uppercase text-tertiary font-bold">BiteMind Neural v2.4 Active</span></div><div class="flex items-center gap-space-xs pl-space-xs"><div class="relative flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEJ4uji_-FjgjB_fD7znsMFfQCDHtT75hODWJnmnZxjC3GkX31I4frvyp9O0C18oCkpGYD5SYspZQfk9KCPPV8f4J0dfxlPtilRDyLEuYsK_RxEBT3X2bn7Tfi4j7wYb2rDDL3lsU9xzTlg2p0Zb1-pIaU4R1fLYAMXWcCPsGpUDzjSDdw11_lRCFj9jaiXVyV_xFUaLg6stELcf___fIjwRFL9UgnSdBg7yqqDj8"/><span class="absolute -bottom-1 -right-1 bg-secondary-container text-on-secondary-container rounded-full p-0.5 flex items-center justify-center shadow-md" title="Premium Epicure"><span class="material-symbols-outlined text-[10px]">award_star</span></span></div></div></div></div></header><main class="w-full pt-20 bg-background min-h-screen"><div class="flex flex-col w-full">
+<div class="w-full max-w-[1360px] mx-auto px-margin py-space-xl flex flex-col gap-space-xl">
+<!-- Top System Telemetry Notice -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pb-space-xs text-on-surface-variant">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-caps text-label-caps uppercase tracking-widest text-primary">System Telemetry / Incident #BM-9042</span>
+<span class="text-surface-variant">•</span>
+<span class="font-body-sm text-body-sm text-error flex items-center gap-1">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-error animate-ping"></span>
+          Degraded Inference Pipeline
+        </span>
+</div>
+<div class="flex items-center gap-space-md font-label-md text-label-md">
+<span class="text-on-surface-variant/70">Edge Node: blr-in-02</span>
+<span class="text-on-surface-variant/70">Cluster Latency: 2,410ms</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-mono text-[11px]">HTTP 504 Gateway Timeout</span>
+</div>
+</div>
+<!-- Active Error Banner Component -->
+<section class="relative rounded-xl bg-surface-container-lowest p-space-lg shadow-2xl overflow-hidden shadow-[0_20px_50px_-10px_rgba(147,0,10,0.3)]" id="error-banner">
+<!-- Glow ambient backdrops -->
+<div class="absolute -top-24 -left-20 w-80 h-80 rounded-full bg-error-container/20 blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-20 right-10 w-96 h-48 rounded-full bg-primary-container/10 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col lg:flex-row items-start justify-between gap-space-lg">
+<div class="flex items-start gap-space-md max-w-3xl">
+<div class="w-12 h-12 rounded-xl bg-error-container/40 flex items-center justify-center shrink-0 shadow-[0_0_20px_rgba(239,68,68,0.35)] text-error">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-error bg-error-container/30 px-2 py-0.5 rounded-full font-bold">Neural Engine Alert</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Koramangala 4th Block Dining Graph</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">Recommendation Engine Temporarily Unavailable</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Our AI taste-synthesis model encountered a timeout while analyzing live dining sentiment for Koramangala. Cached restaurant directory data is intact.
+            </p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm shrink-0 w-full lg:w-auto pt-space-xs lg:pt-0">
+<button class="flex items-center justify-center gap-2 px-space-md py-2.5 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg shadow-[0_4px_16px_rgba(249,115,22,0.35)] hover:scale-[1.02] active:scale-[0.98] transition-transform cursor-pointer" id="retry-btn">
+<span class="material-symbols-outlined text-[18px]" id="retry-icon">sync</span>
+<span>Retry AI Analysis</span>
+</button>
+<button class="flex items-center justify-center gap-2 px-space-md py-2.5 rounded-lg bg-surface-container-high text-on-surface font-label-lg text-label-lg hover:bg-surface-bright transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[18px] text-secondary">tune</span>
+<span>Switch to Rating Fallback Mode</span>
+</button>
+<button class="p-2.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors cursor-pointer" onclick="document.getElementById('error-banner').style.display='none'" title="Dismiss Notification">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 2-Column Main Workspace -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Left Column: Filter Sidebar Context (Degraded / Fallback State) -->
+<aside class="lg:col-span-4 flex flex-col gap-space-lg">
+<div class="rounded-xl bg-surface-container-low p-space-lg flex flex-col gap-space-md shadow-lg">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">Active Parameters</span>
+<span class="font-label-caps text-label-caps text-primary bg-primary-container/15 px-2 py-0.5 rounded-full uppercase">Fallback Mode</span>
+</div>
+<!-- Parameter Pill Stack -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between text-body-sm font-body-sm p-space-sm rounded-lg bg-surface-container">
+<span class="text-on-surface-variant">Target Micro-market</span>
+<span class="text-on-surface font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+                Koramangala 4th Block
+              </span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm p-space-sm rounded-lg bg-surface-container">
+<span class="text-on-surface-variant">Sensory Calibrator</span>
+<span class="text-on-surface-variant/50 line-through">Umami • Low Tannin</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm p-space-sm rounded-lg bg-surface-container">
+<span class="text-on-surface-variant">Sort Criterion</span>
+<span class="text-secondary font-semibold">Pure Critic Rating (Descending)</span>
+</div>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-lowest flex items-start gap-space-xs text-body-sm font-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">info</span>
+<p>Neural inference is paused. Cards are displaying static Michelin &amp; local critic consensus rather than live mood-aligned weights.</p>
+</div>
+</div>
+<!-- Quick Recovery Diagnostics -->
+<div class="rounded-xl bg-surface-container-lowest p-space-lg flex flex-col gap-space-md shadow-md">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-on-surface-variant">Telemetry Health Check</span>
+<span class="h-2 w-2 rounded-full bg-error animate-pulse"></span>
+</div>
+<div class="space-y-2.5">
+<div class="flex justify-between items-center text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Vector DB (Pinecone)</span>
+<span class="text-tertiary flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">check_circle</span> 99.98%</span>
+</div>
+<div class="flex justify-between items-center text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Realtime Dining Telemetry</span>
+<span class="text-error flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">cancel</span> Timed Out</span>
+</div>
+<div class="flex justify-between items-center text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Sommelier Knowledge Graph</span>
+<span class="text-tertiary flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">check_circle</span> Ready</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Right Column: Fallback Results Mode -->
+<main class="lg:col-span-8 flex flex-col gap-space-lg">
+<!-- MetaBar -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm bg-surface-container-lowest px-space-md py-3 rounded-xl shadow-sm">
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-secondary">sort</span>
+<span class="font-label-md text-label-md font-semibold text-secondary">Fallback Mode: Pure Rating Order</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant hidden sm:inline">2 Establishments Cached</span>
+</div>
+<div class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant">
+<span>Showing verified listings</span>
+<span class="material-symbols-outlined text-[16px] text-tertiary">verified</span>
+</div>
+</div>
+<!-- Fallback Restaurant Card 1 -->
+<article class="flex flex-col md:flex-row bg-surface-container rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
+
+<div class="p-space-lg flex flex-col justify-between flex-1 gap-space-md">
+<div>
+<div class="flex items-start justify-between gap-space-xs mb-1">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">The Conservatory Atrium</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Modern Neo-Indian • Small Plates &amp; Ferments</p>
+</div>
+<span class="font-label-md text-label-md text-primary font-bold px-2 py-1 rounded bg-surface-container-high">$$$$</span>
+</div>
+<!-- Fallback Warning Note Component -->
+<div class="mt-3 p-space-sm rounded-lg bg-surface-container-low flex items-start gap-2.5">
+<span class="material-symbols-outlined text-outline text-[18px] shrink-0 mt-0.5">sentiment_dissatisfied</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant/90 leading-snug">
+                  AI commentary unavailable — displaying verified dining metadata and diner reviews.
+                </p>
+</div>
+</div>
+<!-- Metadata & Action -->
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm pt-space-xs">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-caps text-label-caps text-on-surface-variant">Natural Wine Cellar</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-caps text-label-caps text-on-surface-variant">Courtyard Seating</span>
+</div>
+<button class="px-space-md py-2 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-surface-bright transition-colors cursor-pointer w-full sm:w-auto text-center">
+                View Tasting Menu
+              </button>
+</div>
+</div>
+</article>
+<!-- Fallback Restaurant Card 2 -->
+<article class="flex flex-col md:flex-row bg-surface-container rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300">
+
+<div class="p-space-lg flex flex-col justify-between flex-1 gap-space-md">
+<div>
+<div class="flex items-start justify-between gap-space-xs mb-1">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Kuromatsu Izakaya &amp; Robata</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Subterranean Japanese • Highball Bar</p>
+</div>
+<span class="font-label-md text-label-md text-primary font-bold px-2 py-1 rounded bg-surface-container-high">$$$</span>
+</div>
+<!-- Fallback Warning Note Component -->
+<div class="mt-3 p-space-sm rounded-lg bg-surface-container-low flex items-start gap-2.5">
+<span class="material-symbols-outlined text-outline text-[18px] shrink-0 mt-0.5">sentiment_dissatisfied</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant/90 leading-snug">
+                  AI commentary unavailable — displaying verified dining metadata and diner reviews.
+                </p>
+</div>
+</div>
+<!-- Metadata & Action -->
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm pt-space-xs">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-caps text-label-caps text-on-surface-variant">Binchotan Smoked</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high font-label-caps text-label-caps text-on-surface-variant">Private Booths</span>
+</div>
+<button class="px-space-md py-2 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-surface-bright transition-colors cursor-pointer w-full sm:w-auto text-center">
+                View Tasting Menu
+              </button>
+</div>
+</div>
+</article>
+</main>
+</div>
+<!-- Interactive Component Library Spec Drawer / Deep Dive -->
+<section class="mt-space-xl rounded-2xl bg-surface-container-lowest p-space-xl shadow-2xl relative overflow-hidden">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pb-space-lg">
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">architecture</span>
+<span class="font-label-caps text-label-caps uppercase tracking-widest text-primary font-bold">Design System &amp; Telemetry Spec</span>
+</div>
+<h2 class="font-display-lg text-display-lg text-on-surface mt-1 font-semibold">BiteMind Modular Component System</h2>
+<p class="font-editorial-quote text-editorial-quote text-on-surface-variant max-w-2xl mt-2">
+            The foundational UI kit driving atomic consistency across sensory search, degraded telemetry states, and Michelin-grade interactive concierges.
+          </p>
+</div>
+<!-- Spec Filter Tabs -->
+<div class="flex items-center gap-1 bg-surface-container-low p-1.5 rounded-full shrink-0">
+<button class="px-3.5 py-1.5 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-semibold transition-all">All Specs</button>
+<button class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all">Form Controls</button>
+<button class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all">Button States</button>
+<button class="px-3.5 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all">Badges &amp; Telemetry</button>
+</div>
+</div>
+<!-- Bento Showcase Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<!-- BLOCK 1: Form Controls Showcase -->
+<div class="rounded-xl bg-surface-container p-space-lg flex flex-col gap-space-md shadow-md">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">1. Form Controls</span>
+<span class="font-label-caps text-label-caps text-secondary uppercase">Inputs &amp; Selectors</span>
+</div>
+<!-- Dropdown Select With Focus Ring -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant">Neighborhood Select (Focused State)</label>
+<div class="relative">
+<select class="w-full h-11 px-3 bg-surface-container-lowest text-on-surface font-body-md text-body-md rounded-lg appearance-none shadow-[0_0_0_2px_#0c0e12,0_0_0_4px_rgba(249,115,22,0.65),0_0_16px_rgba(249,115,22,0.25)] cursor-pointer pr-10 focus:outline-none">
+<option>Indiranagar 100ft Road</option>
+<option selected="">Koramangala 4th Block</option>
+<option>Lavelle Road &amp; UB City</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 text-primary pointer-events-none">unfold_more</span>
+</div>
+</div>
+<!-- 4-Tier Segmented Budget Control -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant">Expenditure Level (Segmented)</label>
+<div class="grid grid-cols-4 gap-1 p-1 bg-surface-container-lowest rounded-lg">
+<button class="py-1.5 rounded font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer text-center">$</button>
+<button class="py-1.5 rounded font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer text-center">$$</button>
+<button class="py-1.5 rounded bg-surface-container-high font-label-md text-label-md text-primary font-bold shadow transition-colors cursor-pointer text-center">$$$</button>
+<button class="py-1.5 rounded font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer text-center">$$$$</button>
+</div>
+</div>
+<!-- Glowing Range Slider -->
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-label-md text-on-surface-variant">Distance Calibrator</label>
+<span class="font-label-md text-label-md text-primary font-semibold">6.2 km</span>
+</div>
+<div class="relative w-full flex items-center h-5">
+<div class="w-full h-1.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 62%;"></div>
+</div>
+<div class="absolute left-[60%] w-5 h-5 bg-on-surface rounded-full shadow-[0_0_12px_rgba(249,115,22,0.8)] cursor-pointer"></div>
+</div>
+</div>
+<!-- Styled Notes Textarea -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant">Culinary Quirks &amp; Dietary Flags</label>
+<textarea class="w-full bg-surface-container-lowest p-2.5 rounded-lg text-body-sm font-body-sm text-on-surface placeholder:text-on-surface-variant/40 focus:outline-none focus:shadow-[0_0_0_2px_rgba(249,115,22,0.5)] resize-none" placeholder="e.g., Preference for dry Rieslings, zero alliums..." rows="2"></textarea>
+</div>
+</div>
+<!-- BLOCK 2: Button Variants & Actions -->
+<div class="rounded-xl bg-surface-container p-space-lg flex flex-col gap-space-md shadow-md">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">2. Button Variants</span>
+<span class="font-label-caps text-label-caps text-secondary uppercase">Tactile Actions</span>
+</div>
+<!-- Primary Amber CTA -->
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Primary Amber CTA</span>
+<button class="w-full py-2.5 px-space-md rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg font-semibold shadow-[0_4px_16px_rgba(249,115,22,0.35)] hover:scale-[1.01] active:scale-[0.99] transition-all cursor-pointer flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+<span>Synthesize Palette Match</span>
+</button>
+</div>
+<!-- Secondary Ghost / Tactile Button -->
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Secondary Elevated Ghost</span>
+<button class="w-full py-2.5 px-space-md rounded-lg bg-surface-container-high text-on-surface font-label-lg text-label-lg font-semibold hover:bg-surface-bright transition-colors cursor-pointer flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+<span>Refine Sensory Sliders</span>
+</button>
+</div>
+<!-- Icon Action Row -->
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Micro Icon Variants</span>
+<div class="flex items-center gap-space-sm">
+<button class="p-2.5 rounded-lg bg-surface-container-lowest text-primary hover:bg-surface-container-high transition-colors cursor-pointer shadow" title="Favorite Table">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</button>
+<button class="p-2.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-colors cursor-pointer shadow" title="Dispatch Concierge">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+<button class="p-2.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-colors cursor-pointer shadow" title="Audio Sommelier">
+<span class="material-symbols-outlined text-[20px]">headphones</span>
+</button>
+<button class="p-2.5 rounded-lg bg-surface-container-lowest text-error hover:bg-surface-container-high transition-colors cursor-pointer shadow" title="Report Inaccuracy">
+<span class="material-symbols-outlined text-[20px]">flag</span>
+</button>
+</div>
+</div>
+<!-- Loading State with Spinner -->
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Loading State (Active Inference)</span>
+<button class="w-full py-2.5 px-space-md rounded-lg bg-surface-container-low text-on-surface-variant font-label-lg text-label-lg flex items-center justify-center gap-2 cursor-wait opacity-80">
+<svg class="animate-spin h-4 w-4 text-primary" fill="none" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+<path class="opacity-75" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" fill="currentColor"></path>
+</svg>
+<span>Harmonizing Tasting Notes...</span>
+</button>
+</div>
+</div>
+<!-- BLOCK 3: Badges, Affinity & Indicators -->
+<div class="rounded-xl bg-surface-container p-space-lg flex flex-col gap-space-md shadow-md">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">3. Badges &amp; Chips</span>
+<span class="font-label-caps text-label-caps text-secondary uppercase">Affinity Tokens</span>
+</div>
+<!-- Match Quotient Tags -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Match Affinity Score Badges</span>
+<div class="flex flex-wrap items-center gap-2">
+<div class="px-3 py-1 rounded-full bg-surface-container-lowest text-primary font-label-caps text-label-caps font-bold flex items-center gap-1 shadow-[0_0_12px_rgba(249,115,22,0.25)]">
+<span class="material-symbols-outlined text-[13px]">bolt</span> 98% PALATE MATCH
+              </div>
+<div class="px-3 py-1 rounded-full bg-surface-container-lowest text-tertiary font-label-caps text-label-caps font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">spa</span> 91% VEGAN SYNTHESIS
+              </div>
+</div>
+</div>
+<!-- Cuisine Filter Pills -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Cuisine Category Pills</span>
+<div class="flex flex-wrap gap-1.5">
+<button class="px-3 py-1 rounded-full bg-primary-container/20 text-primary font-label-md text-label-md font-semibold cursor-pointer">Fermentation</button>
+<button class="px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-md text-label-md cursor-pointer">Robatayaki</button>
+<button class="px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-md text-label-md cursor-pointer">Subterranean</button>
+<button class="px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-md text-label-md cursor-pointer">Pet-Nat Wines</button>
+</div>
+</div>
+<!-- Live Status Telemetry Indicators -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Live Status Indicators</span>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 font-label-md text-label-md text-on-surface">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-tertiary"></span>
+</span>
+<span>Sub-50ms Gastronomic Inference</span>
+</div>
+<div class="flex items-center gap-2 font-label-md text-label-md text-on-surface">
+<span class="inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+<span>Sommelier Queued (3 dispatches pending)</span>
+</div>
+<div class="flex items-center gap-2 font-label-md text-label-md text-on-surface">
+<span class="inline-flex rounded-full h-2 w-2 bg-error"></span>
+<span>Realtime Sentiment Engine Offline</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- System States Deep Dive: The 5 Atomic Canvas Archetypes -->
+<div class="mt-space-xl flex flex-col gap-space-lg">
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-primary font-bold">Comprehensive States Matrix</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">5 Canonical Application States</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Live visual comparison of Idle, Loading Skeleton, AI Synthesized Card, Empty State, and Error Alert archetypes.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<!-- STATE 1: Idle Search State -->
+<div class="rounded-xl bg-surface-container p-space-md flex flex-col justify-between gap-space-md shadow-md min-h-[220px]">
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-tertiary uppercase">State 01 • Idle Mode</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Awaiting Palate Vector</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Standby state ready for cuisine tags, dietary requirements, or neighborhood selection.</p>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-lowest flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Ready for queries...</span>
+<span class="material-symbols-outlined text-primary text-[18px]">search</span>
+</div>
+</div>
+<!-- STATE 2: Loading Skeleton -->
+<div class="rounded-xl bg-surface-container p-space-md flex flex-col justify-between gap-space-md shadow-md min-h-[220px]">
+<div class="flex flex-col gap-2">
+<span class="font-label-caps text-label-caps text-secondary uppercase">State 02 • Loading Skeleton</span>
+<div class="w-full h-20 rounded-lg bg-surface-container-high animate-pulse"></div>
+<div class="w-3/4 h-4 rounded bg-surface-container-high animate-pulse"></div>
+<div class="w-1/2 h-3 rounded bg-surface-container-high animate-pulse"></div>
+</div>
+<div class="w-full h-8 rounded bg-surface-container-high animate-pulse"></div>
+</div>
+<!-- STATE 3: AI Recommendation Card (Active) -->
+<div class="rounded-xl bg-surface-container p-space-md flex flex-col justify-between gap-space-md shadow-md min-h-[220px]">
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-primary uppercase">State 03 • AI Synthesized</span>
+<span class="text-primary font-bold text-xs bg-primary-container/20 px-2 py-0.5 rounded-full">99% Match</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">L’Amuse Bouche Subterranean</h4>
+<!-- Mini AI Block -->
+<div class="p-2 rounded bg-surface-container-lowest border-l-2 border-primary-container mt-1">
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-wide">BiteMind AI Curation</span>
+<p class="font-editorial-quote text-[12px] leading-snug text-on-surface-variant mt-0.5">
+                  "Selected for oak-aged pet-nats paired with complex koji-fermented mushroom courses."
+                </p>
+</div>
+</div>
+<button class="w-full py-1.5 rounded bg-surface-container-high font-label-md text-label-md text-on-surface text-center">View Reservation</button>
+</div>
+<!-- STATE 4: Empty Filter State -->
+<div class="rounded-xl bg-surface-container p-space-md flex flex-col justify-center items-center text-center gap-space-sm shadow-md min-h-[220px]">
+<span class="material-symbols-outlined text-outline text-[32px]">filter_alt_off</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">No Culinary Overlap</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xs">Zero establishments match “Strictly Raw + 100% Biodynamic + Indiranagar”.</p>
+<button class="px-3 py-1 rounded bg-surface-container-high text-primary font-label-md text-label-md hover:bg-surface-bright transition-colors cursor-pointer">
+              Reset Filters
+            </button>
+</div>
+<!-- STATE 5: Error Alert Module -->
+<div class="rounded-xl bg-surface-container p-space-md flex flex-col justify-between gap-space-md shadow-md min-h-[220px] border-l-4 border-error">
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-error uppercase font-bold">State 05 • Error Alert</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Inference Timeout</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">
+                Real-time sentiment analyzer failed to fetch Koramangala reviews within 5000ms threshold.
+              </p>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex-1 py-1.5 rounded bg-primary-container text-on-primary-container font-label-md text-label-md font-semibold text-center cursor-pointer">
+                Retry Hook
+              </button>
+<button class="px-3 py-1.5 rounded bg-surface-container-high text-on-surface font-label-md text-label-md text-center cursor-pointer">
+                Log Trace
+              </button>
+</div>
+</div>
+<!-- STATE 6: Sommelier Live Stream (Bonus Companion State) -->
+<div class="rounded-xl bg-surface-container p-space-md flex flex-col justify-between gap-space-md shadow-md min-h-[220px]">
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-tertiary uppercase font-bold">Companion Node</span>
+<span class="h-2 w-2 rounded-full bg-tertiary animate-ping"></span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Curator Dispatches</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Live sommelier observations broadcasted from Bengaluru wine cellars.</p>
+</div>
+<div class="p-2 rounded bg-surface-container-lowest text-body-sm font-body-sm text-secondary font-mono flex items-center justify-between">
+<span>DISPATCH #882: NEW VINTAGE</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+<script>
+  // Simple micro-interaction for retry simulation
+  const retryBtn = document.getElementById('retry-btn');
+  const retryIcon = document.getElementById('retry-icon');
+  if (retryBtn && retryIcon) {
+    retryBtn.addEventListener('click', () => {
+      retryIcon.classList.add('animate-spin');
+      const originalText = retryBtn.querySelector('span:last-child').textContent;
+      retryBtn.querySelector('span:last-child').textContent = 'Connecting Node...';
+      
+      setTimeout(() => {
+        retryIcon.classList.remove('animate-spin');
+        retryBtn.querySelector('span:last-child').textContent = 'Retry AI Analysis';
+        alert('Neural Inference Engine (blr-in-02) acknowledged retry: Awaiting GPU cluster scheduler.');
+      }, 1200);
+    });
+  }
+</script></main><footer class="w-full bg-surface-container-lowest relative overflow-hidden py-space-xl shadow-[0_-8px_32px_rgba(0,0,0,0.4)]"><div class="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,rgba(249,115,22,0.06),transparent_70%)] pointer-events-none"></div><div class="w-full px-margin relative z-10"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl pb-space-lg"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary">BiteMind</span><span class="font-label-caps text-label-caps text-primary bg-primary-container/20 px-1.5 py-0.5 rounded-full">AI Concierge</span></div><p class="font-editorial-quote text-editorial-quote text-on-surface-variant max-w-sm">Synthesizing computational intelligence with culinary terroir to calibrate your personal gastronomy radar.</p></div><div class="flex flex-col gap-space-xs"><span class="font-label-caps text-label-caps uppercase text-primary tracking-widest">Curated Metros</span><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-primary transition-colors cursor-pointer">Bengaluru • Indiranagar, Koramangala, Lavelle Road</li><li class="hover:text-primary transition-colors cursor-pointer">Mumbai • Bandra West, Colaba, BKC</li><li class="hover:text-primary transition-colors cursor-pointer">Delhi NCR • Mehrauli, Connaught Place, CyberHub</li></ul></div><div class="flex flex-col gap-space-xs"><span class="font-label-caps text-label-caps uppercase text-primary tracking-widest">Neural Curation</span><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li>Multi-Dimensional Flavor Indexing</li><li>Real-Time Ambient Wait Prediction</li><li>Sommelier-Tuned Wine Pairings</li><li>Subterranean Speakeasy Registry</li></ul></div><div class="flex flex-col gap-space-xs"><span class="font-label-caps text-label-caps uppercase text-primary tracking-widest">System Telemetry</span><div class="flex items-center gap-space-xs bg-surface-container-low px-space-sm py-space-xs rounded-lg"><span class="h-2 w-2 rounded-full bg-tertiary"></span><span class="font-label-md text-label-md text-on-surface">Gastronomy Model API: Operational</span></div><p class="font-body-sm text-body-sm text-on-surface-variant/70 mt-space-xs">Telemetry latency: 28ms • Daily ingestion: 14.8k menus</p></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-on-surface-variant/80"><p>© 2025 BiteMind Inc. Curated with precision for discerning palates.</p><p class="font-editorial-quote text-editorial-quote text-on-surface-variant/60 text-center md:text-right">Data synthesized from verified culinary sources, direct sommelier dispatches, and sensory telemetry.</p></div></div></footer></body></html>
